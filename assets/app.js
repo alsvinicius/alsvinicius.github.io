@@ -1,6 +1,18 @@
 // Catálogo mantido manualmente para não depender da API do GitHub no navegador.
 const repositories = [
   {
+    name: 'skill-manager',
+    description: 'Painel local para gerenciar as skills de agentes instaladas globalmente: ativar e desativar, remover com lixeira, instalar de Git, symlinks por agente e golden source.',
+    language: 'JavaScript',
+    html_url: 'https://github.com/alsvinicius/skill-manager',
+    topics: ['agents', 'skills', 'local-first', 'node'],
+    stargazers_count: 0,
+    forks_count: 0,
+    archived: false,
+    fork: false,
+    pushed_at: '2026-12-25T19:50:30Z'
+  },
+  {
     name: 'public-docs',
     description: 'Documentação pública — estudos de agentic commerce e afins',
     language: 'TypeScript',
